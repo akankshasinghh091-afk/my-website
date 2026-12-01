@@ -1,0 +1,6 @@
+{
+  "name": "OFFMODE — Gen-Z Fashion & Streetwear",
+  "description": "OFFMODE is a trendy, experimental, and affordable Gen-Z fashion brand from Surat, Gujarat offering curated clothing for Men, Women, and Kids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
